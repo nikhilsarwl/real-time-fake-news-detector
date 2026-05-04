@@ -1,0 +1,18 @@
+# Data (never commit large datasets)
+data/
+data/raw/
+data/processed/
+
+# Model artifacts
+models/*.pt
+models/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+*.egg-info/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
